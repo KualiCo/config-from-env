@@ -20,7 +20,7 @@
     "type": "git",
     "url": "git://github.com/KualiCo/config-from-env.git"
   },
-  "license": "MIT",
+  "license": "UNLICENSED",
   "dependencies": {
     "lodash": "^2.4.1"
   }

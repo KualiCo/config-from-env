@@ -1,3 +1,4 @@
+/* Copyright © 2014-2025 Kuali, Inc. - All Rights Reserved */
 var _ = require('lodash');
 
 module.exports = function (defaults, env, prefix, loose) {
